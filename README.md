@@ -1,0 +1,2 @@
+# Microsoft-Defender-for-Endpoint-From-Azure-onboarding-to-verified-network-containment
+I onboarded a Windows 11 Pro VM to Microsoft Defender for Endpoint, used KQL to trace endpoint activity, and tested network containment from a second Azure VM. The strongest result was the recovery test: a continuous ping from the observer VM received replies before isolation, timed out during isolation, and resumed after release collected a .
